@@ -1,7 +1,3 @@
-# app.py
-# ------
-# Flask + TextBlob sentiment app with a single-page UI.
-
 from flask import Flask, request, render_template_string
 from textblob import TextBlob
 
@@ -87,3 +83,4 @@ def index():
 
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=5000, debug=True)
+
